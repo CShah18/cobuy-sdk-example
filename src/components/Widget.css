@@ -1,0 +1,37 @@
+.cobuy-widget {
+  border: 1px solid #e0e0e0;
+  border-radius: var(--cobuy-border-radius);
+  padding: 12px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--cobuy-font-family);
+  background: var(--cobuy-bg-color);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  max-width: 300px;
+}
+
+.cobuy-widget-text {
+  font-size: 14px;
+  color: var(--cobuy-text-color);
+}
+
+.cobuy-highlight {
+  color: var(--cobuy-primary-color);
+  font-weight: bold;
+}
+
+.cobuy-widget-button {
+  background-color: var(--cobuy-primary-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cobuy-widget-button:hover {
+  background-color: var(--cobuy-primary-hover);
+}

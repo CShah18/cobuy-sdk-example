@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoBuy SDK Demo</title>
+    <!-- In production, this would be the CDN URL -->
+    <script src="../dist/cobuy-sdk.iife.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .product-card {
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .product-image {
+            width: 100px;
+            height: 100px;
+            background: #f0f0f0;
+            border-radius: 4px;
+        }
+        .product-info {
+            flex: 1;
+        }
+        .buy-btn {
+            background: #000;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>CoBuy SDK Integration Demo</h1>
+    
+    <div class="product-card">
+        <div class="product-image"></div>
+        <div class="product-info">
+            <h2>Awesome Product</h2>
+            <p>$100.00</p>
+            <button class="buy-btn">Buy Now</button>
+            
+            <!-- CoBuy Widget Container -->
+            <div id="cobuy-widget" style="margin-top: 10px;"></div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize CoBuy
+        if (window.CoBuy) {
+            CoBuy.init({ merchantKey: "DEMO_KEY" });
+
+            CoBuy.renderWidget({
+                productId: "SKU_12345",
+                container: "#cobuy-widget",
+                onCheckout: (data) => {
+                    console.log("Checkout triggered!", data);
+                    alert("Checkout triggered for group: " + data.groupId);
+                }
+            });
+        } else {
+            console.error("CoBuy SDK not loaded");
+        }
+    </script>
+</body>
+</html>

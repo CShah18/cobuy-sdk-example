@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopCo - Vanilla JS Example</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 
+      In a real deployment, this would be:
+      <script src="https://cdn.cobuy.app/sdk/v1.js"></script>
+    -->
+    <script src="../../../dist/cobuy-sdk.iife.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ShopCo</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Cart (0)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="product-detail">
+            <div class="product-gallery">
+                <div class="main-image"></div>
+            </div>
+            <div class="product-info">
+                <span class="badge">Best Seller</span>
+                <h2>Premium Wireless Headphones</h2>
+                <div class="price">
+                    <span class="current">$299.00</span>
+                </div>
+                <p class="description">
+                    Experience high-fidelity audio with our premium wireless headphones. 
+                    Features active noise cancellation, 30-hour battery life, and plush ear cushions.
+                </p>
+                
+                <div class="actions">
+                    <button class="btn-primary">Add to Cart</button>
+                    
+                    <!-- CoBuy Widget Container -->
+                    <div id="cobuy-widget-container"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

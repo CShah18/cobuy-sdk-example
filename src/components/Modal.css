@@ -1,0 +1,271 @@
+.cobuy-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  font-family: var(--cobuy-font-family);
+}
+
+.cobuy-modal-content {
+  background: var(--cobuy-bg-color);
+  padding: 24px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  animation: cobuy-fade-in 0.2s ease-out;
+}
+
+@keyframes cobuy-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cobuy-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.cobuy-modal-header h2 {
+  margin: 0 0 8px 0;
+  color: var(--cobuy-text-color);
+}
+
+.cobuy-modal-header p {
+  margin: 0 0 20px 0;
+  color: #666;
+}
+
+.cobuy-group-status {
+  margin-bottom: 20px;
+}
+
+.cobuy-progress-bar {
+  height: 8px;
+  background-color: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.cobuy-progress-fill {
+  height: 100%;
+  background-color: var(--cobuy-primary-color);
+  transition: width 0.3s ease;
+}
+
+.cobuy-progress-text {
+  font-size: 14px;
+  color: #444;
+  text-align: center;
+}
+
+.cobuy-timer {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.cobuy-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cobuy-btn-primary {
+  background-color: var(--cobuy-primary-color);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: var(--cobuy-border-radius);
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.cobuy-btn-primary:hover {
+  background-color: var(--cobuy-primary-hover);
+}
+
+.cobuy-waiting-msg {
+  text-align: center;
+}
+
+.cobuy-share-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.cobuy-share-buttons button {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cobuy-success-msg {
+  text-align: center;
+  color: var(--cobuy-primary-color);
+}
+
+.cobuy-group-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.cobuy-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.cobuy-group-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cobuy-members-count {
+  font-weight: bold;
+  color: var(--cobuy-text-color);
+}
+
+.cobuy-discount-badge {
+  font-size: 0.8em;
+  background: #e6f7ff;
+  color: #0070f3;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.cobuy-btn-secondary {
+  background: transparent;
+  border: 1px solid var(--cobuy-primary-color);
+  color: var(--cobuy-primary-color);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.cobuy-btn-secondary:hover {
+  background: var(--cobuy-primary-color);
+  color: white;
+}
+
+.cobuy-btn-secondary:disabled {
+  border-color: #ccc;
+  color: #ccc;
+  cursor: not-allowed;
+  background: transparent;
+}
+
+.cobuy-empty-state {
+  text-align: center;
+  color: #666;
+  padding: 20px 0;
+}
+
+.cobuy-loading {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.cobuy-btn-text {
+  background: none;
+  border: none;
+  color: #666;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 12px;
+  padding: 4px;
+}
+
+.cobuy-btn-text:hover {
+  color: var(--cobuy-text-color);
+}
+
+.cobuy-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #999;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.cobuy-divider::before,
+.cobuy-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.cobuy-divider span {
+  padding: 0 10px;
+}
+
+.cobuy-group-image {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 12px;
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transform-origin: center;
+  animation: cobuy-bob 3s ease-in-out infinite;
+}
+
+@keyframes cobuy-bob {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-4px) scale(1.01); }
+  100% { transform: translateY(0); }
+}
+
+.cobuy-group-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.cobuy-expiry {
+  font-size: 12px;
+  color: #888;
+}
+
+.cobuy-progress-bar.small {
+  height: 6px;
+  border-radius: 6px;
+  background: #f3f3f3;
+  overflow: hidden;
+  margin-top: 6px;
+}
